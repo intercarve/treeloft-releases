@@ -18,7 +18,7 @@ On Windows, use AWS's installer.
 1. Download `treeloft-<version>-macos.dmg`.
 2. Open it and drag **treeloft** to **Applications**.
 3. Open treeloft from Applications. It appears in the menu bar.
-4. In treeloft's **Settings**, tick **Start at login** and **treeloft command
+4. In treeloft's **Settings**, check **Start at login** and **treeloft command
    in Terminal**.
 
 treeloft updates itself.
@@ -58,7 +58,7 @@ treeloft updates itself.
 3. Open `treeloft.exe`. It isn't signed, so Windows may say "Windows
    protected your PC": click **More info**, then **Run anyway**. It appears
    in the system tray.
-4. In treeloft's **Settings**, tick **Start at login**.
+4. In treeloft's **Settings**, check **Start at login**.
 5. For the command line, add that folder to your PATH and use
    `treeloft-cli` (for example `treeloft-cli --help`).
 
@@ -94,7 +94,7 @@ install this version by hand once, as above.
 - **The AppImage won't start, mentioning FUSE (Linux):** install FUSE:
   `sudo apt install fuse3` (Ubuntu, Debian) or `sudo dnf install fuse3`
   (Fedora).
-- **"treeloft: command not found":** on a Mac, tick **treeloft command in
+- **"treeloft: command not found":** on a Mac, check **treeloft command in
   Terminal** in Settings. On Linux, log out and back in, or use
   `~/.local/bin/treeloft`. On Windows, use `treeloft-cli` after adding its
   folder to your PATH.
